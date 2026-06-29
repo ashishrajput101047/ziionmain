@@ -1,0 +1,44 @@
+.header {
+   border : 1px solid rgb(201, 198, 198);
+   width: 1351.5px;height: 77px;
+   background: #F0FFF0;
+   display: flex;
+   gap: 20px;
+   color: #808080;
+   font-weight: normal;
+   font-size: 16px;
+   justify-content: left;
+   background: 	#ffffff;
+
+}
+
+.subheader {
+margin-left: 280px;
+justify-content: right;
+display: flex;
+gap: 25px;
+}
+
+.img{
+   width: 180px; height: 35px;
+   padding-top: 16px;
+   margin-left: 20px;
+}
+
+.button{
+   width: 150px;height: 35px;
+   border-radius: 10px;
+   border: 1px solid blue;
+   color: blue;
+   font-size: 15px;
+   background: white;
+   margin-top: 18px;
+   margin-left: 160px;
+   
+}
+
+.button:hover{
+   color: #ffffff;
+   background: blue;
+
+}

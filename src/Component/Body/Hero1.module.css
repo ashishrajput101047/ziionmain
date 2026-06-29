@@ -1,0 +1,108 @@
+.hero1{
+    width: 1351px; height : 800px;
+    background: #ffff;
+    color: black;
+    /* border : 2px solid grey; */
+}
+
+.proftrn{
+    width: 220px; height: 20px;
+    border: 1px solid #D3D3D3;
+    border-radius: 24px;
+    padding: 10px 0px 10px 30px;
+    background: #f2f2f2;
+    margin-left: 90px;
+    margin-top: 80px;
+}
+
+.course{
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    margin-left: 90px;
+    margin-top: 40px;
+    /* display: flex; */
+    /* border: 1px solid black; */
+}
+
+.para{
+    width: 400px ;height: auto;
+    margin-left: 90px;
+    margin-top: -30px;
+    font-size: 24px;
+    font-weight: 400;
+    color: #737373;
+    /* display: flex;
+    border: 1px solid black; */
+}
+
+.active_course{
+    width: 205px;height: 52px;
+    border: 1px solid #D3D3D3;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s ease, box-shadow 1s ease;
+    margin-left: 90px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+.active_course:hover{
+    transform: scale(1.02);
+    box-shadow: 3px 4px 8px #e6e6e6;
+}
+
+.expert{
+    width: 205px;height: 52px;
+    border: 1px solid #D3D3D3;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s ease, box-shadow 1s ease;
+    margin-left: 20px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+.expert:hover{
+    transform: scale(1.02);
+    box-shadow: 3px 4px 8px #e6e6e6;
+}
+
+.hand{
+    width: 205px;height: 52px;
+    border: 1px solid #D3D3D3;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s ease, box-shadow 1s ease;
+    margin-left: -320px;
+    margin-top: 115px;
+    cursor: pointer;
+}
+
+.hand:hover{
+    transform: scale(1.02);
+    box-shadow: 3px 4px 8px #e6e6e6;
+}
+
+.smallbox{
+    display: flex;
+}
+
+.datascience{
+    width: 400px; height: 400px;
+    margin-left: 380px;
+      transform: scale(1.05);
+   transition: transform 1s ease,
+}
